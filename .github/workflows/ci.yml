@@ -34,18 +34,18 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Parse SMTP report script
-        uses: DevOpsDerek/workflows/.github/actions/check-python-syntax@dac4b81c298cb3ea6821ea312efa5375f42d5ccb
+        uses: DevOpsDerek/workflows/.github/actions/check-python-syntax@e89288956ef57d586c4f77c743c0898cfb4da5fe
         with:
-          python-version: "3.12.8"
+          python-version: "3.13.18"
           source-path: 06_automation/send_report.py
 
   lint:
     name: Lint (ruff)
     permissions:
       contents: read
-    uses: DevOpsDerek/workflows/.github/workflows/lint-python-ruff.yml@30f86d7d8536364b0a31de4bc66214b39e8785bb
+    uses: DevOpsDerek/workflows/.github/workflows/lint-python-ruff.yml@e89288956ef57d586c4f77c743c0898cfb4da5fe
     with:
-      python-version: "3.12.8"
+      python-version: "3.13.18"
       ruff-version: "0.11.13"
 
   # ── Job 2: Test matrix ───────────────────────────────────────────────────────
