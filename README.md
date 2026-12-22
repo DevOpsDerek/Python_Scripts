@@ -20,7 +20,7 @@ sysadmin-scripts/
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Python 3.8 or higher
+- Python 3.10 or higher
 - pip (Python package manager)
 
 ### Install Dependencies
@@ -67,3 +67,7 @@ python 02_system_monitoring/system_info.py
 See `requirements.txt`. Most scripts use only the Python standard library.
 `psutil` is required for system/process monitoring scripts.
 `schedule` is required for the automation scripts.
+
+## Licence
+
+[MIT](LICENSE). Use it, change it and share it.
